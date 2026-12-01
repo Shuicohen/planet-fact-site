@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE_URL = 'https://planet-fact-site-z05k.onrender.com';
+const API_BASE_URL = '';
 
 export const fetchPlanets = async () => {
   try {
