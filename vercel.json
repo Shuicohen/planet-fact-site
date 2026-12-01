@@ -1,0 +1,9 @@
+{
+  "installCommand": "cd client && npm install",
+  "buildCommand": "cd client && npm run build",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    { "source": "/api/planets", "destination": "/api/planets" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
